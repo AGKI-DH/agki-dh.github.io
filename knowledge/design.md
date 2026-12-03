@@ -26,7 +26,7 @@ Unterseiten gibt es nicht. Die englische Fassung ist die Hauptadresse, die deuts
 
 - Höchstens zwei Sätze Prosa je Teil.
 - Drei Schriftstile auf der ganzen Seite: Titel, Fließtext und fetter Fließtext. Zwischenüberschriften und Thementitel teilen sich den fetten Fließtext.
-- Teile sind durch Weißraum und eine Haarlinie getrennt, ohne Flächen und Kästen.
+- Teile sind nur durch Weißraum getrennt, ohne Flächen, Kästen und Linien. Die einzige Linie steht unter dem Kopf.
 - Der Kopf ist hell und trägt nur den Namen der AG als Rückweg und den Sprachumschalter.
 - Der Ton ist der eines wissenschaftlichen Fortbildungsangebots, sachlich und weder beunruhigend noch werbend.
 
@@ -49,3 +49,4 @@ Vortragende, Partner und Förderer, Daten und Slot, der Abschnitt „Why now“,
 - 03.12.2026, wörtlich zum Formatabsatz: „Das ist doch nicht so fix. Sessions können auch länger sein oder kürzer sein, könnten vielleicht auch ein Workshop sein oder ein Training. Also, wir können unterschiedliche Formate anbieten.“ Regel im Maßstab: none. Stand: umgesetzt, der Absatz nennt keine Dauer mehr und lässt Vortrag, Workshop und Training zu.
 - 03.12.2026, wörtlich zum Einleitungssatz: „Lass uns den Stil ein bisschen wissenschaftlicher machen, also eher ein wissenschaftliches Fortbildungsformat. Es darf nicht zu verängstigend sein oder zu euphorisch.“ Regel im Maßstab: none. Stand: umgesetzt in der Einleitung beider Sprachen.
 - 03.12.2026, wörtlich zum Sprunglink „Propose a talk“: „Das schaut ja ein bisschen zu verkäuferisch aus, sondern die Information, dass man sich melden kann, steht gar nicht auf der Webseite. Da habe ich andere Kanäle, sondern das ist nur fürs Programm.“ Regel im Maßstab: none. Stand: umgesetzt, Sprunglink und Abschnitt „Mitmachen“ sind entfernt.
+- 03.12.2026, wörtlich: „Weniger horizontale Linien.“ Regel im Maßstab: Trennung durch Weißraum statt Linien. Stand: umgesetzt, die Linien zwischen den Teilen und über dem Fuß sind entfernt.

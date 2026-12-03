@@ -1,8 +1,8 @@
 /* Stylesheet of the series page only. Font stack and colours follow the
    existing Bootstrap pages of the site, so the page reads as part of it
    without loading Bootstrap from a CDN. The page uses three text styles
-   (title, body, bold body) and separates its parts by whitespace and
-   hairlines; the density check in knowledge/design.md holds it to that. */
+   (title, body, bold body) and separates its parts by whitespace alone,
+   with one hairline under the header; the density check in knowledge/design.md holds it to that. */
 @layer reset, tokens, base, layout, components;
 
 @layer reset {
@@ -45,8 +45,6 @@
     margin-inline: auto;
   }
   main > section { padding-block: var(--section); }
-  main > section + section > .wrap { border-block-start: 1px solid var(--rule); padding-block-start: var(--section); }
-  main > section + section { padding-block-start: 0; }
   .prose { max-inline-size: var(--measure); }
 }
 
@@ -76,5 +74,5 @@
   .topics strong { display: block; font-weight: 700; }
   .topics li:target strong { text-decoration: underline; }
 
-  .site-foot .wrap { border-block-start: 1px solid var(--rule); padding-block: var(--section); }
+  .site-foot .wrap { padding-block: var(--section); }
 }
