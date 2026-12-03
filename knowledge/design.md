@@ -44,3 +44,4 @@ Vortragende, Partner und Förderer, Daten und Slot, der Abschnitt „Why now“,
 
 - 03.12.2026, wörtlich: „ich will termien nur als themtisch udn noch ohen speaker. wir haben noch keienn fxien speaker oder partner. das sit alel snoch ina rbeit“. Regel im Maßstab: keine Platzhalter. Stand: umgesetzt im ersten Entwurf der Seite.
 - 03.12.2026, wörtlich: „Ja, heller Kopf passt“, auf die Frage, ob das ruhige Muster mit hellem Kopf bleibt oder die dunkle Leiste der AG-Seite zurückkommt. Regel im Maßstab: Bestätigung des Gestaltungsmusters am ersten Ausschnitt. Stand: gilt für die Seite.
+- 03.12.2026, wörtlich zum Formatabsatz: „Das ist doch nicht so fix. Sessions können auch länger sein oder kürzer sein, könnten vielleicht auch ein Workshop sein oder ein Training. Also, wir können unterschiedliche Formate anbieten.“ Regel im Maßstab: none. Stand: umgesetzt, der Absatz nennt keine Dauer mehr und lässt Vortrag, Workshop und Training zu.

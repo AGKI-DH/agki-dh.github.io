@@ -20,7 +20,7 @@ Jede Aussage ist als *fix*, *Vorschlag*, *Annahme* oder *offen* gekennzeichnet, 
 
 - Name der Reihe: “AI Governance and Cybersecurity”, englisch.
 - Öffentliche Texte entstehen auf Englisch. Die Unterseite wird zweisprachig, Deutsch und Englisch.
-- Format: Termine zu je 90 Minuten über Zoom, Vortragssprache Deutsch oder Englisch, Fragen in beiden Sprachen, erste Hälfte 2027.
+- Format: Termine über Zoom, Vortragssprache Deutsch oder Englisch, Fragen in beiden Sprachen, erste Hälfte 2027. Länge und Form sind nicht fix: 90 Minuten sind ein Ausgangswert, ein Termin kann länger oder kürzer sein und auch ein Workshop oder Training werden (Klarstellung Christopher Pollin, 3.12.2026).
 - Folien werden veröffentlicht, möglichst auf Englisch. Weitere Materialien nur mit Zustimmung der Vortragenden.
 - Call for Speakers an die AG-Mailingliste verschickt (3.12.2026).
 - Budgetanfrage an den DHd-Vorstand verschickt (3.12.2026).
