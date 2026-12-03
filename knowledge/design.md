@@ -14,9 +14,10 @@ Die Seite zeigt nur, was feststeht. Was in Arbeit ist, fehlt auf der Seite und s
 
 ## Teile in ihrer Reihenfolge
 
-1. Titel mit zwei Sätzen zu Gegenstand und Zielgruppe.
+1. Titel mit einem Satz zu Gegenstand und Zielgruppe und einer Zeile zum Format (Form der Termine, Zoom, Zeitraum, Sprachen, Vorkenntnisse).
 2. Programm als nummerierte Liste der Themen, das Hauptelement der Seite. Jedes Thema hat einen Titel und einen Satz Inhalt und trägt den Anker `topic-N`, der in beiden Sprachen gleich ist.
-3. Format in zwei Sätzen.
+
+Ein eigener Formatabschnitt entfiel am 03.12.2026, seine Angaben stehen seither unter dem Titel. Der Satz, dass die Folien veröffentlicht werden, kommt mit den ersten Materialien zurück.
 
 Die Seite dient nur dem Programm. Einen Aufruf, sich zu melden, trägt sie nicht, dafür gibt es andere Kanäle.
 
@@ -29,6 +30,8 @@ Unterseiten gibt es nicht. Die englische Fassung ist die Hauptadresse, die deuts
 - Teile sind nur durch Weißraum getrennt, ohne Flächen, Kästen und Linien. Die einzige Linie steht unter dem Kopf.
 - Der Kopf ist hell und trägt nur den Namen der AG als Rückweg und den Sprachumschalter.
 - Der Ton ist der eines wissenschaftlichen Fortbildungsangebots, sachlich und weder beunruhigend noch werbend.
+
+Der erste Bildschirm ist an der Wortgrenze der Messung: Titel, zwei Zeilen und fünf Themen füllen sie aus. Eine Zeile, die den Namen der AG ausschreibt, passte deshalb am 03.12.2026 nicht mehr hinein, der Name steht im Fuß. Wer etwas ergänzt, nimmt dafür etwas anderes heraus.
 
 Die Grenzen kommen aus der Dichtemessung `check_ui_density.cjs` mit dem Profil `page`, bei 1280 und 360 Pixel Breite. Wer Text ergänzt, misst danach neu, weil der erste Bildschirm auf dem Handy am Wortlimit liegt.
 

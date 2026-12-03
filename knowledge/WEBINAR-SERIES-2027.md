@@ -62,6 +62,16 @@ Die Titel sind Arbeitstitel. Mit *Vorschlag* markierte Inhalte und die erweitert
 | 4 | Sichere Software mit Vibe Coding bzw. Agentic Coding | mit KI entwickeln, ohne Lücken einzubauen; erkennen, wann Code geprüft werden muss; Lizenzieren und Publizieren | Vortragende gesucht |
 | 5 | KI-Agenten verantwortungsvoll einsetzen | Arbeitsumgebung, die Daten am eigenen Rechner schützt und AI Act und DSGVO berücksichtigt (Formulierung ist *Vorschlag*, ursprünglich “die dem AI Act entspricht”); Agenten mit minimalen Zugriffsrechten; gemeinsames Einrichten. *Vorschlag:* Regeln für den KI-Einsatz in der Einrichtung | Vortragende gesucht |
 
+**Lernziele je Thema (Vorschlag vom 3.12.2026, mit den Convenors nicht abgestimmt)**
+
+Zu einem Fortbildungsformat passt je Thema ein Satz, was die Teilnehmenden danach können. Die Sätze verwenden nur die abgestimmten Inhalte der Tabelle und stehen noch nicht auf der Website.
+
+1. Die Teilnehmenden können die Grundbegriffe der Cybersicherheit einordnen und erklären, wie KI Angriffe und Verteidigung verändert.
+2. Sie können die gängigen Angriffswege auf die Systeme ihrer Einrichtung benennen und einschätzen, welche Schutzmaßnahmen dagegen wirken.
+3. Sie können auflisten, welche Systeme ihr Projekt betreibt, entscheiden, was abgemeldet werden kann, und Updates einordnen.
+4. Sie können mit KI-Unterstützung Software entwickeln und erkennen, wann der erzeugte Code geprüft werden muss.
+5. Sie können eine Arbeitsumgebung für KI-Agenten einrichten, die ihre Daten schützt und dem Agenten nur die nötigen Zugriffsrechte gibt.
+
 **Zusätzliche Kandidaten**
 
 - *Einführung in Agentic Engineering* (Christopher Pollin, Angebot). Kann früh und flexibel terminiert werden und als Auftakt dienen. Details in Abschnitt 7. Überschneidet sich mit Termin 5, das Verhältnis ist offen.

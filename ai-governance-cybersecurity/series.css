@@ -22,6 +22,9 @@
     --measure: 40rem;
     --gap: clamp(1rem, 0.6rem + 2vw, 1.5rem);
     --section: clamp(3rem, 2.4rem + 3vw, 4rem);
+    /* Space between the parts. It grows on a narrow screen so the first
+       screen of a phone does not fill with text. */
+    --between: clamp(4rem, 10rem - 7vw, 8rem);
   }
 }
 
@@ -44,7 +47,8 @@
     inline-size: min(100% - 2 * var(--gap), 70rem);
     margin-inline: auto;
   }
-  main > section { padding-block: var(--section); }
+  main { padding-block: var(--section); }
+  main > section + section { padding-block-start: var(--between); }
   .prose { max-inline-size: var(--measure); }
 }
 
@@ -65,6 +69,7 @@
   .lang { display: flex; gap: 0.5rem; }
 
   h1 + p { margin-block-start: 1.25rem; }
+  p + p { margin-block-start: 0.75rem; }
   h2 + p { margin-block-start: 0.5rem; }
   .note { font-weight: 400; }
 
