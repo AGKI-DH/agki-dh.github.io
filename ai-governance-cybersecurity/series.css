@@ -64,7 +64,6 @@
   .site-bar a:hover { text-decoration: underline; }
   .site-bar .brand { font-weight: 700; }
   .site-bar [aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; }
-  .bar-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.5rem; }
   .lang { display: flex; gap: 0.5rem; }
 
   h1 + p { margin-block-start: 1.25rem; }

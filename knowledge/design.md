@@ -17,7 +17,8 @@ Die Seite zeigt nur, was feststeht. Was in Arbeit ist, fehlt auf der Seite und s
 1. Titel mit zwei Sätzen zu Gegenstand und Zielgruppe.
 2. Programm als nummerierte Liste der Themen, das Hauptelement der Seite. Jedes Thema hat einen Titel und einen Satz Inhalt und trägt den Anker `topic-N`, der in beiden Sprachen gleich ist.
 3. Format in zwei Sätzen.
-4. Mitmachen mit einem Link zur Mailingliste.
+
+Die Seite dient nur dem Programm. Einen Aufruf, sich zu melden, trägt sie nicht, dafür gibt es andere Kanäle.
 
 Unterseiten gibt es nicht. Die englische Fassung ist die Hauptadresse, die deutsche liegt unter `de/`.
 
@@ -26,7 +27,8 @@ Unterseiten gibt es nicht. Die englische Fassung ist die Hauptadresse, die deuts
 - Höchstens zwei Sätze Prosa je Teil.
 - Drei Schriftstile auf der ganzen Seite: Titel, Fließtext und fetter Fließtext. Zwischenüberschriften und Thementitel teilen sich den fetten Fließtext.
 - Teile sind durch Weißraum und eine Haarlinie getrennt, ohne Flächen und Kästen.
-- Der Kopf ist hell und trägt den Namen der AG als Rückweg, einen Sprunglink zu „Mitmachen“ und den Sprachumschalter. Der Sprunglink kam nach der ersten Leseprobe dazu, in der eine unbeteiligte Leserin im ersten Bildschirm keinen nächsten Schritt fand.
+- Der Kopf ist hell und trägt nur den Namen der AG als Rückweg und den Sprachumschalter.
+- Der Ton ist der eines wissenschaftlichen Fortbildungsangebots, sachlich und weder beunruhigend noch werbend.
 
 Die Grenzen kommen aus der Dichtemessung `check_ui_density.cjs` mit dem Profil `page`, bei 1280 und 360 Pixel Breite. Wer Text ergänzt, misst danach neu, weil der erste Bildschirm auf dem Handy am Wortlimit liegt.
 
@@ -45,3 +47,5 @@ Vortragende, Partner und Förderer, Daten und Slot, der Abschnitt „Why now“,
 - 03.12.2026, wörtlich: „ich will termien nur als themtisch udn noch ohen speaker. wir haben noch keienn fxien speaker oder partner. das sit alel snoch ina rbeit“. Regel im Maßstab: keine Platzhalter. Stand: umgesetzt im ersten Entwurf der Seite.
 - 03.12.2026, wörtlich: „Ja, heller Kopf passt“, auf die Frage, ob das ruhige Muster mit hellem Kopf bleibt oder die dunkle Leiste der AG-Seite zurückkommt. Regel im Maßstab: Bestätigung des Gestaltungsmusters am ersten Ausschnitt. Stand: gilt für die Seite.
 - 03.12.2026, wörtlich zum Formatabsatz: „Das ist doch nicht so fix. Sessions können auch länger sein oder kürzer sein, könnten vielleicht auch ein Workshop sein oder ein Training. Also, wir können unterschiedliche Formate anbieten.“ Regel im Maßstab: none. Stand: umgesetzt, der Absatz nennt keine Dauer mehr und lässt Vortrag, Workshop und Training zu.
+- 03.12.2026, wörtlich zum Einleitungssatz: „Lass uns den Stil ein bisschen wissenschaftlicher machen, also eher ein wissenschaftliches Fortbildungsformat. Es darf nicht zu verängstigend sein oder zu euphorisch.“ Regel im Maßstab: none. Stand: umgesetzt in der Einleitung beider Sprachen.
+- 03.12.2026, wörtlich zum Sprunglink „Propose a talk“: „Das schaut ja ein bisschen zu verkäuferisch aus, sondern die Information, dass man sich melden kann, steht gar nicht auf der Webseite. Da habe ich andere Kanäle, sondern das ist nur fürs Programm.“ Regel im Maßstab: none. Stand: umgesetzt, Sprunglink und Abschnitt „Mitmachen“ sind entfernt.
