@@ -1,0 +1,45 @@
+# Gestaltung der Seite zur Reihe „AI Governance and Cybersecurity“
+
+Dieses Dokument hält den freigegebenen Oberflächenplan der Unterseite `ai-governance-cybersecurity/` fest. Den inhaltlichen Stand der Reihe führt [WEBINAR-SERIES-2027.md](WEBINAR-SERIES-2027.md), die Pflege beschreibt die [README](../README.md).
+
+## Grundsatz
+
+Die Seite zeigt nur, was feststeht. Was in Arbeit ist, fehlt auf der Seite und steht dort auch nicht als Ankündigung. Nach der Entscheidung vom 03.12.2026 sind die Termine deshalb reine Themen, ohne Vortragende, Partner, Förderer, Daten und Slot.
+
+## Lesende und Aufgaben
+
+- Mögliche Vortragende finden ein Thema und schlagen sich oder andere vor.
+- Interessierte sehen, worum es geht und in welchem Format.
+- Die Convenors geben einen Link auf ein Thema weiter.
+
+## Teile in ihrer Reihenfolge
+
+1. Titel mit zwei Sätzen zu Gegenstand und Zielgruppe.
+2. Programm als nummerierte Liste der Themen, das Hauptelement der Seite. Jedes Thema hat einen Titel und einen Satz Inhalt und trägt den Anker `topic-N`, der in beiden Sprachen gleich ist.
+3. Format in zwei Sätzen.
+4. Mitmachen mit einem Link zur Mailingliste.
+
+Unterseiten gibt es nicht. Die englische Fassung ist die Hauptadresse, die deutsche liegt unter `de/`.
+
+## Budget
+
+- Höchstens zwei Sätze Prosa je Teil.
+- Drei Schriftstile auf der ganzen Seite: Titel, Fließtext und fetter Fließtext. Zwischenüberschriften und Thementitel teilen sich den fetten Fließtext.
+- Teile sind durch Weißraum und eine Haarlinie getrennt, ohne Flächen und Kästen.
+- Der Kopf ist hell und trägt den Namen der AG als Rückweg, einen Sprunglink zu „Mitmachen“ und den Sprachumschalter. Der Sprunglink kam nach der ersten Leseprobe dazu, in der eine unbeteiligte Leserin im ersten Bildschirm keinen nächsten Schritt fand.
+
+Die Grenzen kommen aus der Dichtemessung `check_ui_density.cjs` mit dem Profil `page`, bei 1280 und 360 Pixel Breite. Wer Text ergänzt, misst danach neu, weil der erste Bildschirm auf dem Handy am Wortlimit liegt.
+
+## Abweichungen von der übrigen AG-Seite
+
+- Die Seite lädt kein Bootstrap und keine andere Datei von einem CDN. Schrift und Farben folgen den bestehenden Seiten in einer eigenen Stildatei.
+- Der Kopf ist hell und nicht die dunkle Leiste der Startseite, weil die dunkle Leiste einen vierten Schriftstil bräuchte.
+- Die Seite bleibt hell, auch wenn das Gerät ein dunkles Schema meldet, wie die bestehenden Seiten.
+
+## Nicht auf der Seite
+
+Vortragende, Partner und Förderer, Daten und Slot, der Abschnitt „Why now“, das Angebot einer Einführung in Agentic Engineering sowie alles aus dem internen Dokument. Sie kommen dazu, sobald die Convenors sie festgelegt haben.
+
+## Operator feedback
+
+- 03.12.2026, wörtlich: „ich will termien nur als themtisch udn noch ohen speaker. wir haben noch keienn fxien speaker oder partner. das sit alel snoch ina rbeit“. Regel im Maßstab: keine Platzhalter. Stand: umgesetzt im ersten Entwurf der Seite.

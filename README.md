@@ -28,6 +28,7 @@ Die AG widmet sich der Erforschung und Anwendung generativer KI, insbesondere La
 index.html             Startseite mit Webinar-, Aktivitäts- und Ressourcen-Listen
 pages/webinar/         Einzelseiten für jedes Webinar (page-N.html)
 pages/activities/      Einzelseiten für Workshops und AG-Meetings
+ai-governance-cybersecurity/  Seite der Reihe 2027, Englisch (index.html) und Deutsch (de/index.html)
 assets/                style.css, script.js
 img/                   Bilder und Thumbnails
 slides/                PDFs der Vorträge
@@ -45,6 +46,16 @@ Die Seite ist rein statisches HTML ohne Build-Schritt und wird über GitHub Page
 2. Folien (falls vorhanden) als PDF nach `slides/` legen.
 3. Neue Datei `pages/webinar/page-NN.html` anlegen — am einfachsten die zuletzt bestehende Webinar-Seite kopieren und Titel, Datum, Autor:innen, Inhalte sowie die `citation_*`- und `DC.*`-Meta-Tags im `<head>` anpassen.
 4. In [index.html](index.html) im Abschnitt `#webinars` eine neue Card **am Anfang des passenden Jahres-Blocks** ergänzen. Die oberste Card desselben Jahres als Vorlage kopieren und Bildpfad, Titel, Link und Datum anpassen.
+
+## Seite der Reihe „AI Governance and Cybersecurity“ pflegen
+
+Die Seite liegt unter `ai-governance-cybersecurity/` und besteht aus zwei Dateien mit demselben Aufbau, `index.html` auf Englisch und `de/index.html` auf Deutsch. Jede Änderung wird in beiden Dateien gemacht.
+
+- **Thema ändern oder ergänzen.** Im Abschnitt Programm steht je Thema ein `<li id="topic-N">` mit dem Titel in `<strong>` und einem Satz darunter. Die Nummer im `id` bleibt in beiden Sprachen gleich und wird nicht neu vergeben, weil Links darauf zeigen.
+- **Nur Feststehendes.** Vortragende, Daten und Förderer kommen erst auf die Seite, wenn sie zugesagt sind. Platzhalter wie „folgt“ stehen dort nicht.
+- **Sichtbarkeit.** Die Seite ist nirgends verlinkt und trägt `<meta name="robots" content="noindex">`. Zum Veröffentlichen wird diese Zeile in beiden Dateien entfernt und die Seite von der Startseite verlinkt.
+
+Aufbau und Gestaltungsgrenzen stehen in [knowledge/design.md](knowledge/design.md), der inhaltliche Stand der Reihe in [knowledge/WEBINAR-SERIES-2027.md](knowledge/WEBINAR-SERIES-2027.md).
 
 ## Lokale Vorschau
 
