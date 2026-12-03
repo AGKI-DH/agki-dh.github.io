@@ -25,7 +25,8 @@ Jede Aussage ist als *fix*, *Vorschlag*, *Annahme* oder *offen* gekennzeichnet, 
 - Call for Speakers an die AG-Mailingliste verschickt (3.12.2026).
 - Budgetanfrage an den DHd-Vorstand verschickt (3.12.2026).
 - Anfrage an das Institute of Information Security der TU Graz verschickt, einzelne Professor\*innen sind zusätzlich direkt angeschrieben.
-- Die Unterseite wird mit Claude Code gebaut und bleibt zunächst versteckt.
+- Die Unterseite wird mit Claude Code gebaut und bleibt zunächst versteckt. Ein erster Entwurf liegt seit dem 3.12.2026 auf dem Branch `webinar-series-2027` unter `ai-governance-cybersecurity/`, Stand in Abschnitt 10.
+- Die Unterseite dient nur dem Programm und zeigt nur Feststehendes: Themen ohne Vortragende, Partner, Förderer und Daten, und keinen Aufruf, sich zu melden (Entscheidung Christopher Pollin, 3.12.2026).
 
 **Offen**
 
@@ -107,14 +108,14 @@ Sechs Entwicklungen, so wie sie im Konzept stehen. Die Kurzbelege verweisen auf 
 
 ### 6.1 Ist-Zustand des Repositories
 
-- GitHub Pages aus dem Branch `main`, rein statisches HTML ohne Build-Schritt, Bootstrap 5.
+- GitHub Pages aus dem Branch `main`. Die Seiten sind von Hand geschriebenes statisches HTML mit Bootstrap 5, das zur Laufzeit von einem CDN geladen wird. GitHub Pages baut das Repository mit Jekyll, `_config.yml` schließt dabei `knowledge/` von der Website aus.
 - `index.html` mit den Abschnitten Webinare, Aktivitäten, Ressourcen. Webinare als Karten, nach Jahren gruppiert.
 - `pages/webinar/page-N.html` (derzeit bis 23), `pages/activities/`, `assets/` (`style.css`, `script.js`), `img/`, `slides/` (PDF), `knowledge/` (interne Anleitungen, z. B. `ZENODO.md`).
 - `CITATION.cff`, `.zenodo.json`, `LICENSE`. Inhalte unter CC BY 4.0.
 - Externe Bezüge: Zotero-Gruppe `agki-dh`, DHd-Verbandsseite, Mailingliste.
 - Sprache bisher durchgehend Deutsch.
 
-Diese Angaben stammen aus dem Lesen der veröffentlichten Seite und der Repository-Übersicht. Vor der Arbeit im Repository selbst prüfen.
+Die Angaben zu Pages, Jekyll, Ordnern und Sprache sind am 3.12.2026 im Repository geprüft. Die Zotero-Gruppe und die externen Seiten wurden dabei nicht geöffnet.
 
 ### 6.2 Ziel der Unterseite
 
@@ -127,6 +128,8 @@ Die Unterseite soll drei Dinge leisten.
 Mögliche Bausteine: Kurzbeschreibung und “Why now”, Programm, Aufruf mit Kontakt, Förderer, Materialien je Termin, Ressourcen, Ansprechpersonen (nur mit Einwilligung), Zitierhinweis.
 
 Nicht auf die Seite gehören Honorare, Budget und interne Korrespondenz.
+
+Der erste Entwurf setzt davon nur das Bewerben mit Titel, Kurzbeschreibung, Formatzeile und Programm um. Aufruf und Kontakt stehen nach der Entscheidung vom 3.12.2026 nicht auf der Seite. Verwalten und Wissen teilen folgen, sobald Termine und Materialien feststehen.
 
 ### 6.3 Rahmenbedingungen
 
@@ -149,6 +152,8 @@ Vorschlag aus der Vorbereitung: **Astro** (Version 7.4 laut einer inoffiziellen 
 Erwogene Alternativen: Eleventy (am nächsten am heutigen HTML, Mehrsprachigkeit muss selbst gebaut werden), Hugo (keine npm-Abhängigkeit, Mehrsprachigkeit von Haus aus, eigene Template-Sprache). Hugo wäre die zweite Wahl.
 
 Die Wahl darf nach Sichtung des Repositories revidiert werden, wenn etwas dagegen spricht.
+
+Für den ersten Entwurf ist sie revidiert: Die Unterseite besteht aus zwei von Hand geschriebenen HTML-Dateien, Englisch und Deutsch, mit eigener Stildatei und ohne Framework, CDN und JavaScript. Für eine Seite mit fünf Themen lohnt ein Build-Schritt nicht, und für die anderen Convenors ändert sich so nichts. Die Frage stellt sich neu, sobald Termine, Vortragende und Materialien an einer Stelle gepflegt werden sollen. Dann ist neben Astro auch eine Datendatei im vorhandenen Jekyll zu prüfen, weil sie ohne Umstellung der Pages-Einstellungen auskommt.
 
 **Die eine Ausnahme von der technischen Entscheidungsfreiheit:** Ob die ganze AG-Seite auf ein Framework mit Build-Schritt umgestellt wird oder nur die Unterseite, ist nicht entschieden. Die Umstellung ändert, wie Sarah Oberbichler und Gerrit Brüning ein Webinar eintragen, und braucht deren Zustimmung. Bis dahin: auf einem Branch arbeiten, `main` nicht verändern, und eine Variante bereithalten, die ohne Gesamtmigration auskommt.
 
@@ -247,6 +252,12 @@ Bewusst offen gehalten.
 2. Einen Vorschlag machen, wie die Unterseite und die Zweisprachigkeit am besten in das Bestehende passen. Dabei die technische Richtung aus Abschnitt 6.4 prüfen und begründet bestätigen oder ersetzen. Beide Wege skizzieren: nur die Unterseite, und die Umstellung der ganzen Seite.
 3. Auf einem Branch einen Entwurf bauen, mit Platzhaltern für alles Offene.
 4. Festhalten, wie die Seite gepflegt wird, in der bestehenden Dokumentation und nicht in vielen neuen Einzeldateien.
+
+**Stand am 3.12.2026**
+
+Schritt 1, 3 und 4 sind für einen ersten Entwurf erledigt: Das Repository ist gesichtet, die Unterseite liegt auf dem Branch `webinar-series-2027`, Aufbau und Gestaltungsgrenzen stehen in [design.md](design.md), die Pflege in der README. Von Schritt 2 ist der Weg „nur die Unterseite“ umgesetzt, die Umstellung der ganzen Seite ist nur in Abschnitt 6.4 skizziert. Die Lernziele je Thema in Abschnitt 3 sind ein Vorschlag und stehen nicht auf der Seite.
+
+Offen für die nächste Arbeitsrunde: der Entwurf ist den beiden anderen Convenors noch nicht gezeigt, die Quellen von „Warum jetzt“ sind nicht alle im Volltext gelesen, und die Seite hat kein Vorschaubild für geteilte Links.
 
 **Nicht tun**
 

@@ -38,7 +38,7 @@ knowledge/             Interne Anleitungen (z.B. ZENODO.md für Release-Workflow
 LICENSE                CC-BY 4.0
 ```
 
-Die Seite ist rein statisches HTML ohne Build-Schritt und wird über GitHub Pages aus dem `main`-Branch ausgeliefert.
+Die Seite ist von Hand geschriebenes statisches HTML und wird über GitHub Pages aus dem `main`-Branch ausgeliefert. GitHub Pages baut das Repository dabei mit Jekyll, `_config.yml` schließt `knowledge/` von der Website aus.
 
 ## Neues Webinar hinzufügen
 

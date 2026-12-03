@@ -45,6 +45,11 @@ Die Grenzen kommen aus der Dichtemessung `check_ui_density.cjs` mit dem Profil `
 
 Vortragende, Partner und Förderer, Daten und Slot, der Abschnitt „Why now“, das Angebot einer Einführung in Agentic Engineering sowie alles aus dem internen Dokument. Sie kommen dazu, sobald die Convenors sie festgelegt haben.
 
+## Offen
+
+- Eine dritte Leseprobe nach dem Umbau des Titelblocks ist nicht gelaufen, ebenso wenig die Prüfung bei 200 Prozent Zoom.
+- Das Vorschaubild für geteilte Links fehlt.
+
 ## Operator feedback
 
 - 03.12.2026, wörtlich: „ich will termien nur als themtisch udn noch ohen speaker. wir haben noch keienn fxien speaker oder partner. das sit alel snoch ina rbeit“. Regel im Maßstab: keine Platzhalter. Stand: umgesetzt im ersten Entwurf der Seite.
@@ -53,3 +58,4 @@ Vortragende, Partner und Förderer, Daten und Slot, der Abschnitt „Why now“,
 - 03.12.2026, wörtlich zum Einleitungssatz: „Lass uns den Stil ein bisschen wissenschaftlicher machen, also eher ein wissenschaftliches Fortbildungsformat. Es darf nicht zu verängstigend sein oder zu euphorisch.“ Regel im Maßstab: none. Stand: umgesetzt in der Einleitung beider Sprachen.
 - 03.12.2026, wörtlich zum Sprunglink „Propose a talk“: „Das schaut ja ein bisschen zu verkäuferisch aus, sondern die Information, dass man sich melden kann, steht gar nicht auf der Webseite. Da habe ich andere Kanäle, sondern das ist nur fürs Programm.“ Regel im Maßstab: none. Stand: umgesetzt, Sprunglink und Abschnitt „Mitmachen“ sind entfernt.
 - 03.12.2026, wörtlich: „Weniger horizontale Linien.“ Regel im Maßstab: Trennung durch Weißraum statt Linien. Stand: umgesetzt, die Linien zwischen den Teilen und über dem Fuß sind entfernt.
+- 03.12.2026, wörtlich zum Stand mit Titelblock, Formatzeile und Programm: „Also, ich finde den Entwurf mal gut. Die Seite können wir mal so lassen.“ Regel im Maßstab: Abnahme am Bildschirm. Stand: der Entwurf ist als Arbeitsstand abgenommen. Der Name der AG bleibt damit im Fuß.
